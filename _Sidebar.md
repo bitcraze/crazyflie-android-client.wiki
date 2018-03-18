@@ -1,0 +1,7 @@
+* [Home](/bitcraze/crazyflie-android-client/wiki)
+  * [Device compatibility](/bitcraze/crazyflie-android-client/wiki/Device-compatibility)
+  * [User guide](/bitcraze/crazyflie-android-client/wiki/User-guide)
+    * [Advanced features](/bitcraze/crazyflie-android-client/wiki/Advanced-features)
+    * [Connecting an external controller](bitcraze/crazyflie-android-client/wiki/Connecting-an-external-controller)
+    * [Bootloader](/bitcraze/crazyflie-android-client/wiki/Bootloader)
+  * [Development](/bitcraze/crazyflie-android-client/wiki/Development)
