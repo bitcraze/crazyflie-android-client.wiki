@@ -27,7 +27,7 @@ In addition to the USB OTG cable, you'll also need:
 
 ## Connect a Playstation Controller (over Bluetooth)
 Some Android devices made by Sony, like the Xperia Z1, support the PS3/PS4 controller natively.
-Otherwise your Android device must be rooted and you need to install the [SixAxis Controller app](https://play.google.com/store/apps/details?id=com.dancingpixelstudios.sixaxiscontroller) (paid)
+Otherwise your Android device must be rooted and you need to install the [SixAxis Controller app](https://play.google.com/store/apps/details?id=com.dancingpixelstudios.sixaxiscontroller) (paid).
 
 ### Setup
 1. Use the Sixaxis Controller app to pair and connect the Playstation Controller
