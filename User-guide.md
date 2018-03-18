@@ -1,6 +1,7 @@
 # User guide
 
 ## UI
+[[/img/MainScreen_explained.png|Main screen explained]]
 
 ## Connecting to the Crazyflie
 
