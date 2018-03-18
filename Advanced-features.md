@@ -69,3 +69,16 @@ When the [Buzzer deck](https://store.bitcraze.io/collections/decks/products/buzz
 Preferences button → Controller Settings → Gamepad axis and button mapping → Alt 1/2
 * After the connection to the Crazyflie is established, press the assigned button and the melody will start to play. Press the assigned button again to stop the melody.
 * There is also an on-screen button to play/stop the imperial march.
+
+## Console view
+When the console view is enabled, it will show the Console messages sent from the Crazyflie to the client during the first connection process after the Crazyflie has been switched on.
+
+**Please note:**
+* If you reconnect to your Crazyflie without switching it on and off again, no console messages will be sent.
+
+**Usage:**
+* The console view can be enabled in the settings: Preferences button → App Settings → Show console
+* If you "long press" on the console view, a dialog should open and show two options:
+  * Copy to clipboard
+  * Clear the console
+
