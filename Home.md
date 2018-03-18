@@ -14,5 +14,7 @@
 * [Google Play Store](https://play.google.com/store/apps/details?id=se.bitcraze.crazyfliecontrol2)
 * [Latest APK from GitHub](https://github.com/bitcraze/crazyflie-android-client/releases)
 
+## [Device compatibility](https://github.com/bitcraze/crazyflie-android-client/wiki/Device-compatibility)
+
 ## User guide
 ## Development
