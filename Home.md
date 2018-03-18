@@ -17,4 +17,4 @@
 ## [Device compatibility](https://github.com/bitcraze/crazyflie-android-client/wiki/Device-compatibility)
 
 ## [User guide](https://github.com/bitcraze/crazyflie-android-client/wiki/User-guide)
-## Development
+## [Development](https://github.com/bitcraze/crazyflie-android-client/wiki/Development)
