@@ -68,9 +68,9 @@ The buttons and axes are assigned by default to work with a Playstation controll
 
 ## [Advanced features](https://github.com/bitcraze/crazyflie-android-client/wiki/Advanced-features)
 
+## [Bootloader](https://github.com/bitcraze/crazyflie-android-client/wiki/Bootloader)
+
 ## Preferences
-
-
 
 ## Feature support
 |Feature|Crazyradio|Bluetooth LE|
