@@ -73,6 +73,8 @@ Preferences button → Controller Settings → Gamepad axis and button mapping �
 ## Console view
 When the console view is enabled, it will show the Console messages sent from the Crazyflie to the client during the first connection process after the Crazyflie has been switched on.
 
+[[/img/ConsoleView.png|Console view]]
+
 **Please note:**
 * If you reconnect to your Crazyflie without switching it on and off again, no console messages will be sent.
 
